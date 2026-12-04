@@ -10,7 +10,6 @@
   <img align="center" alt="oveeer-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img align="center" alt="oveeer-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
   <img align="center" alt="oveeer-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="right" alt="oveeer-pic" height="150" style="border-radius:50px;" src="https://avatars.akamai.steamstatic.com/c824cf2b0098f32196f5c2ba323371ba8be18dbb_full.jpg">
 </div>
   
   ##
